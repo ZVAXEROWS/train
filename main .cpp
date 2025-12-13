@@ -2,6 +2,7 @@
 using namespace std;
 int main()
 {
-    cout << "Hello, World!" << endl;
+    cout << "Hello Adham!" << endl;
     return 0;
 }
+// This program prints "Hello, World!" to the console.
