@@ -9,6 +9,8 @@ int main()
 
     cout <<"All English all the time \n";
 
+    cout <<"ya rb\n";
+
     return 0;
 }
 // This program prints "Hello, World!" to the console.
